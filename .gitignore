@@ -1,0 +1,19 @@
+# Menyembunyikan file kredensial Google Cloud (Sangat Krusial!)
+*.json
+credentials/
+key.json
+secrets.py
+
+# Menyembunyikan environment variables & konfigurasi lokal
+.env
+.env.local
+config.py
+
+# Menyembunyikan folder virtual environment Python
+venv/
+.venv/
+env/
+
+# Menyembunyikan file cache Python
+__pycache__/
+*.pyc
